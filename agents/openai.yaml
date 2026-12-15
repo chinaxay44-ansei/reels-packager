@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播视频剪辑与包装"
+  short_description: "听原声剪气口，按内容设计 9:16 竖屏成片，支持独立会话滚动并发"
+  default_prompt: "用 $reels-packager 包装当前目录中前 6 条未剪辑的真人口播，保留原语言，做完这 6 条就停。"

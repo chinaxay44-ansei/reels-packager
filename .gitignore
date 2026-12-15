@@ -1,0 +1,22 @@
+# Keep local media, working files and virtual environments out of this distribution.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SKILL.md
+!/agents/
+/agents/*
+!/agents/openai.yaml
+!/assets/
+/assets/*
+!/assets/Alexandria.ttf
+!/assets/Cairo.ttf
+!/assets/number.ttf
+!/assets/OFL-alexandria.txt
+!/assets/OFL-cairo.txt
+!/references/
+/references/*
+!/references/*.md
+!/scripts/
+/scripts/*
+!/scripts/*.py
